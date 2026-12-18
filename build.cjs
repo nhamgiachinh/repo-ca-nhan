@@ -50,3 +50,5 @@ function buildEdition(src, out, expected) {
 buildEdition('v2','dist/v2',505)
 
 buildEdition('v3','dist/v3',513)
+
+buildEdition('v4','dist/v4',522)
