@@ -45,6 +45,8 @@ function buildEdition(src, out, expected) {
  }
  assert.equal(offset,data.length)
  assert.equal(seen.size,expected+1)
- console.log('Ready: second edition, encrypted files verified',seen.size)
+ console.log('Ready:',src,'encrypted files verified',seen.size)
 }
 buildEdition('v2','dist/v2',505)
+
+buildEdition('v3','dist/v3',513)
