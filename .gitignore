@@ -1,0 +1,9 @@
+# Do not commit local settings, decrypted web builds or access links.
+.env
+.env.*
+*.key
+*.pem
+*.secret
+*.private
+/access-link*
+/local-only/
